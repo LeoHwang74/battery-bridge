@@ -1,6 +1,6 @@
-# BatteryBridge (电池桥) 1.0
+# BatteryBridge (电池桥) 1.1
 
-English | [中文](#电池桥-batterybridge-10)
+English | [中文](#电池桥-batterybridge-11)
 
 A WebView shell plus a native `BatteryManager` / `PowerManager` data bridge that renders the phone's real battery data onto a web dashboard in real time.
 
@@ -9,21 +9,27 @@ A WebView shell plus a native `BatteryManager` / `PowerManager` data bridge that
 | Item | Value |
 | --- | --- |
 | App name | 电池桥 (BatteryBridge) |
-| Version | 1.0 |
-| versionCode | 1 |
+| Version | 1.1 |
+| versionCode | 2 |
 | Package | `com.batterybridge` |
-| File | `battery-bridge-1.0-release.apk` |
-| Size | 38,980 bytes (~38 KB) |
-| Build date | 2026-12-13 |
-| SHA-256 | `BED2E77A1AF1AEA007B8D992753EC6A9898834CB2B9972A5D923E694F9F94C52` |
+| File | `battery-bridge-1.1-release.apk` |
+| Size | 38,912 bytes (~38 KB) |
+| Build date | 2026-12-15 |
+| SHA-256 | `62F1EDB308196210517041407B2509EB1BA880973B5B3109A45756B9C934AB5E` |
 
 Build environment: JDK 17 · Gradle 8.9 · AGP 8.7.3 · compileSdk / targetSdk 35 · minSdk 24 (Android 7.0).
 Permissions: `INTERNET`, `ACCESS_NETWORK_STATE` (required by WebView). No dangerous permissions, no root.
 
+## What's new in 1.1
+
+- The ETA block now shows **正在预估** while the charge / discharge rate is still being sampled (instead of "样本不足，稍等十几秒" or "电量变化不明显"). Once an estimate is available it still shows "xx 分钟后充满 / 耗尽".
+- The "充电状态" (charging status) row no longer appends "（是）/（否）"; it now shows the plain status: 充电中 / 放电中 / 已充满 / 未充电.
+- 1.1 installs directly over 1.0 (same signing key, versionCode 2); no uninstall is needed.
+
 ## Download
 
-Release asset: <https://github.com/LeoHwang74/battery-bridge/releases/download/v1.0/battery-bridge-1.0-release.apk>
-Same file in this repo: [battery-bridge-1.0-release.apk](battery-bridge-1.0-release.apk)
+Release asset: <https://github.com/LeoHwang74/battery-bridge/releases/download/v1.1/battery-bridge-1.1-release.apk>
+Same file in this repo: [battery-bridge-1.1-release.apk](battery-bridge-1.1-release.apk)
 
 ## Features
 
@@ -37,7 +43,7 @@ Same file in this repo: [battery-bridge-1.0-release.apk](battery-bridge-1.0-rele
 ## Install
 
 ```bash
-adb install -r battery-bridge-1.0-release.apk
+adb install -r battery-bridge-1.1-release.apk
 ```
 
 You can also open the Release link above on the phone and install directly; allow "install unknown apps" first.
@@ -51,7 +57,7 @@ You can also open the Release link above on the phone and install directly; allo
 
 ---
 
-# 电池桥 BatteryBridge 1.0
+# 电池桥 BatteryBridge 1.1
 
 WebView 外壳 + 原生 `BatteryManager` / `PowerManager` 数据桥，把手机真实的电池数据实时渲染到一个网页仪表盘上。
 
@@ -60,21 +66,27 @@ WebView 外壳 + 原生 `BatteryManager` / `PowerManager` 数据桥，把手机�
 | 项 | 值 |
 | --- | --- |
 | 应用名 | 电池桥（BatteryBridge） |
-| 版本 | 1.0 |
-| versionCode | 1 |
+| 版本 | 1.1 |
+| versionCode | 2 |
 | 包名 | `com.batterybridge` |
-| 文件 | `battery-bridge-1.0-release.apk` |
-| 大小 | 38,980 字节（约 38 KB） |
-| 构建时间 | 2026-12-13 |
-| SHA-256 | `BED2E77A1AF1AEA007B8D992753EC6A9898834CB2B9972A5D923E694F9F94C52` |
+| 文件 | `battery-bridge-1.1-release.apk` |
+| 大小 | 38,912 字节（约 38 KB） |
+| 构建时间 | 2026-12-15 |
+| SHA-256 | `62F1EDB308196210517041407B2509EB1BA880973B5B3109A45756B9C934AB5E` |
 
 构建环境：JDK 17 · Gradle 8.9 · AGP 8.7.3 · compileSdk / targetSdk 35 · minSdk 24（Android 7.0）。
 权限：`INTERNET`、`ACCESS_NETWORK_STATE`（WebView 需要），无危险权限，不用 root。
 
+## 1.1 更新内容
+
+- 「预计」在速率采样阶段显示 **正在预估**（不再显示「样本不足，稍等十几秒」「电量变化不明显」）；估算出结果后仍显示「xx 分钟后充满 / 耗尽」。
+- 「充电状态」一行去掉了「（是）/（否）」后缀，直接显示 充电中 / 放电中 / 已充满 / 未充电。
+- 1.1 可直接覆盖安装 1.0（同一签名，versionCode 2），无需先卸载。
+
 ## 下载
 
-Release 附件：<https://github.com/LeoHwang74/battery-bridge/releases/download/v1.0/battery-bridge-1.0-release.apk>
-仓库内同一份文件：[battery-bridge-1.0-release.apk](battery-bridge-1.0-release.apk)
+Release 附件：<https://github.com/LeoHwang74/battery-bridge/releases/download/v1.1/battery-bridge-1.1-release.apk>
+仓库内同一份文件：[battery-bridge-1.1-release.apk](battery-bridge-1.1-release.apk)
 
 ## 功能
 
@@ -88,7 +100,7 @@ Release 附件：<https://github.com/LeoHwang74/battery-bridge/releases/download
 ## 安装
 
 ```bash
-adb install -r battery-bridge-1.0-release.apk
+adb install -r battery-bridge-1.1-release.apk
 ```
 
 手机端也可直接打开上面的 Release 链接安装，需允许「安装未知来源应用」。
